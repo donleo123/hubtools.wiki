@@ -7,5 +7,5 @@ Make a pull request with name: (Copy ->) `````````Edit Plugin`````````
 ---
 
 
-[Contact](https://github.com/donleo123/hubtoolss/wiki/Contact)
+[Contact](https://github.com/donleo123/hubtools/wiki/Contact)
 
